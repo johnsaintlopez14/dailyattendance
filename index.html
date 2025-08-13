@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Instapay Monthly Payroll</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="background-design"></div>
+
+  <!-- LOGIN SECTION -->
+  <div id="loginSection" style="display: block;">
+    <img src="https://uploads.onecompiler.io/43fxe3kf9/43spcj4ry/new-logo.png" alt="Instapay Logo">
+    <h4>Login to Access Payroll</h4>
+
+    <label for="username">Username:</label>
+    <input type="text" id="username" />
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" />
+
+    <button onclick="login()">Login</button>
+    <p id="loginError" style="color:red; display:none;">Invalid credentials. Try again.</p>
+  </div>
+
+  <!-- PAYROLL SECTION -->
+  <div id="payrollApp" style="display: none;">
+    <div class="main-container">
+
+      <!-- LEFT PANEL -->
+      <div class="left-panel">
+        <img src="https://uploads.onecompiler.io/43fxe3kf9/43spcj4ry/new-logo.png" alt="Instapay Logo">
+        <h2>Monthly Payroll System (Weekdays Only)</h2>
+
+        <div class="employee-input-section">
+        <label for="empName">Employee Name:</label>
+        <input type="text" id="empName" autocomplete="off" />
+        </div>
+
+
+        <!--CashAdvance-->
+        <label for="cashAdvance">Cash Advance for the Month (₱):</label>
+        <input type="number" id="cashAdvance" value="0" min="0" />
+
+        <!--Pag-Ibig deduction-->
+        <label for="pagibig">Pag-IBIG Deduction (₱):</label>
+        <input type="number" id="pagibig" value="100" min="0" />
+
+        <!--SSS Deduction-->
+        <label for="sss">SSS Deduction (₱):</label>
+        <input type="number" id="sss" value="150" min="0" />
+
+        <!--Philhealth deduction-->
+        <label for="philhealth">PhilHealth Deduction (₱):</label>
+        <input type="number" id="philhealth" value="250" min="0" />
+
+        <button onclick="generatePayslip()">Generate Payslip</button>
+        <button onclick="downloadPayslipExcel()">Download Payslip as Excel</button>
+        <button onclick="downloadPayslipWord()">Download Payslip as Word</button>
+        <button onclick="window.print()">Print Payslip</button>
+
+        <!-- Logout Button -->
+        <div class="logout-section">
+          <button onclick="logout()">Log Out</button>
+        </div>
+
+        <!-- Payslip History + Clear -->
+        <h4>Payslip History 
+          <button class="clear-history-button" onclick="clearPayslipHistory()">Clear</button>
+        </h4>
+        <div id="payslip-history" class="payslip-history-container"></div>
+      </div>
+
+      <!-- RIGHT PANEL -->
+      <div class="right-panel">
+        <div class="cutoff-row">
+          <div class="section">
+            <h3>First Cutoff (1st–15th)</h3>
+            <div id="cutoff1"></div>
+          </div>
+          <div class="section">
+            <h3>Second Cutoff (16th–End)</h3>
+            <div id="cutoff2"></div>
+          </div>
+        </div>
+
+        <div class="result" id="output" style="display: none;"></div>
+
+        <h4>Generated Payslip History</h4>
+        <div id="history"></div>
+      </div>
+
+    </div>
+    <footer>@Instapay2019</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

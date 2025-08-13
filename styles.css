@@ -1,0 +1,375 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+  background-color: #B4E50D;
+  color: rgb(0, 0, 0);
+}
+
+.main-container {
+  display: flex;
+  flex-direction: row;
+  padding: 20px;
+  gap: 30px;
+}
+
+.left-panel {
+ 
+  max-width: 300px;
+  margin-bottom: auto;
+  background-color: #fff;
+  padding: 20px;
+  color: black;
+  border-right: 3px solid black;
+  border-bottom: 3px solid black;
+  border-left: 3px solid black;
+  border-top: 3px solid black;
+}
+
+.right-panel {
+  flex: 3;
+  padding: 20px;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 20px;
+  background-color: white;
+}
+
+h2 {
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  color: black;
+  border-width: 50%;
+ 
+}
+h3 {
+  margin-top: 30px;
+  color: rgb(0, 0, 0);
+}
+
+h4 {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.attendance-input {
+  width: 80px;
+  padding: 3px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.empname input [type="text"]
+.empname input [type="name"] {
+ width: 20%;
+ padding: 6px ;
+ margin-top:5px ;
+}
+input[type="text"],
+input[type="number"] {
+  width: 12%;
+  padding: 4px;
+  margin-top: 5px;
+
+}
+footer{
+  color: white;
+  padding: 10px;
+  margin-top: 100px;
+  border-style: solid black;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  border: solid black;
+  background: black;
+}
+button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  background: #31e718;
+  color: black;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+.attendance-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.attendance-row span {
+  width: 220px;
+  color: black;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0px;
+  margin-top: 10px;
+  background-color: #2072fc;
+}
+
+.calendar-day {
+  border: 1px solid #ccc;
+  padding: 10px;
+  background: black;
+  color: white;
+  min-height: 60px;
+  text-align: center;
+}
+
+.calendar-day span {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.calendar-label {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  font-weight: bold;
+  color: black;
+}
+
+.result {
+  margin-top: 30px;
+  padding: 15px;
+  background: #2072fc;
+  border: 4px solid white;
+  color: white;
+  font-size: 16px;
+}
+
+.history-item {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #2986ff;
+  border: 4px solid white;
+  border-radius: 8px;
+  color: white;
+  font-size: 17px;
+  line-height: 1.6;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.history-item:hover {
+  background-color: #3d94ff;
+  transform: scale(1.01);
+}
+
+.history-item strong {
+  font-size: 19px;
+  color: #ffffff;
+}
+
+input[disabled] {
+  background-color: #eee;
+  font-style: italic;
+  border: none;
+}
+
+.cutoff-row {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.cutoff-row .section {
+  flex: 1;
+  min-width: 300px;
+}
+
+
+@media print {
+  @page {
+    size: landscape;
+    margin: 10mm;
+  }
+
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  .calendar,
+  .calendar-label,
+  .attendance-row,
+  .result {
+    page-break-inside: avoid;
+  }
+
+  button,
+  input,
+  label,
+  h2,
+  .left-panel {
+    display: none !important;
+  }
+
+  #output {
+    display: block !important;
+  }
+}
+
+/* login  and logOut section */
+#loginSection {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 30px;
+  margin-top: 200px;
+  background-color: white;
+  border: 2px solid #333;
+  color: black;
+  border-radius: 10px;
+  
+}
+
+#loginSection input {
+  width: 95%;
+  padding: 8px;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+
+#loginSection button {
+  width: 100%;
+  padding: 10px;
+  background-color: #31e718;
+  color: black;
+  border: 1px solid #000;
+  cursor: pointer;
+}
+
+.logout-section {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 2px solid #ccc;
+  text-align: center;
+}
+
+.logout-section button {
+  background-color: #ff4d4d;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.logout-section button:hover {
+  background-color: #bebebe;
+  
+}
+.payslip-history-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+
+.payslip-history-header button {
+  padding: 6px 12px;
+  background-color: #ff5c5c;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.payslip-history-header button:hover {
+  background-color: #f80000;
+  color: #000;
+}
+.clear-history-button {
+  height: fit-content;
+  padding: 6px 12px;
+  background-color: #ff5c5c;
+  color: white;
+  border: 3px solid #ff5c5c; /* You can now change this independently */
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.clear-history-button:hover {
+  background-color: #cc0000;
+  border-color: #cc0000;
+}
+
+.employee-input-section {
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 2px solid #444; /* Example border */
+  background-color: #f9f9f9; /* Light background */
+  border-radius: 6px;
+  width:auto ;
+}
+
+.employee-input-section label {
+  display: block;
+  font-weight: bold;
+  text-align: center;
+}
+
+.employee-input-section input {
+  width: auto;
+  padding: 8px;
+  margin-top: 4px;
+}
+
+/* background design */
+
+.background-design {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: white;
+  overflow: hidden;
+}
+
+.background-design::before,
+.background-design::after {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 60%;
+  left: -50%;
+  border-radius: 50%;
+}
+
+.background-design::before {
+  top: 10%;
+  background: #8cc63f; /* Green wave */
+  transform: rotate(-4deg);
+}
+
+.background-design::after {
+  top: 40%;
+  background: #0072bc; /* Blue wave */
+  transform: rotate(4deg);
+}
+
